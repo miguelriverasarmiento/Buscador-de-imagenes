@@ -1,0 +1,54 @@
+.container {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  padding: 50px;
+  background-color: chartreuse;
+  text-align: center;
+}
+
+.div-images {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 2rem;
+  background-color: rgb(212, 212, 212);
+}
+.div-button {
+  text-align: center;
+  background-color: rgb(212, 212, 212);
+}
+
+p {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 100;
+}
+
+.download-button {
+  position: relative;
+  background-color: #4CAF50; /* Verde */
+  border: none;
+  color: white;
+  padding: 10px 24px;
+  text-align: center;
+  text-decoration: none;
+  display: contents;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
